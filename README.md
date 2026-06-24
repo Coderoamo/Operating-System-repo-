@@ -1,2 +1,11 @@
 # Operating System(repo)
-My repository on Operating Systems
+Hello there this will be my repo to my upcomming OS that
+will be called EnoughOS(name is tentative!)
+
+# Architecture
+
+- 32 bit OS(?)
+
+# Features
+
+- TBA
